@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Personal plugin marketplace for Claude Code",
-    "version": "1.0.50",
+    "version": "1.0.51",
     "pluginRoot": "./plugins"
   },
   "plugins": [
@@ -47,6 +47,19 @@
         "name": "Dominik Drag"
       },
       "tags": ["explanation", "documentation", "code-understanding", "architecture", "onboarding"]
+    },
+    {
+      "name": "recent-sessions",
+      "source": {
+        "source": "github",
+        "repo": "dominikdrag/recent-sessions"
+      },
+      "description": "A floating Recent chip above the Claude desktop app's message box: your latest sessions from every project, with status, one click away",
+      "version": "0.1.0",
+      "author": {
+        "name": "Dominik Drag"
+      },
+      "tags": ["mod", "desktop", "sessions", "navigation"]
     }
   ]
 }
